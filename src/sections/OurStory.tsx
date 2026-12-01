@@ -24,7 +24,7 @@ import thumb4 from '../assets/photos/gallery-thumb-4.jpg';
 import thumb5 from '../assets/photos/gallery-thumb-5.jpg';
 import storyPolaroid from '../assets/photos/story-polaroid.jpg';
 import storyBg from '../assets/backgrounds/story-silk-navy.webp';
-import bookCoverArt from '../assets/book/book-cover.webp';
+import bookCoverClosed from '../assets/book/book-cover-closed.webp';
 import { siteConfig } from '../config/site';
 import { GoldDivider, DotIndicator, SectionNav } from '../components/Decor';
 import { useReveal } from '../hooks/useReveal';
@@ -169,7 +169,7 @@ function FilmReel() {
       {BACK_PETALS.map((p, i) => (
         <span
           key={`back-${i}`}
-          className="petal absolute bottom-2 z-0 block h-2 w-2 rounded-full"
+          className="reel-petal absolute bottom-2 z-0 block h-2 w-2 rounded-full"
           style={{ left: p.left, backgroundColor: p.color, animationDelay: p.delay }}
           aria-hidden="true"
         />
@@ -197,7 +197,7 @@ function FilmReel() {
       {FRONT_PETALS.map((p, i) => (
         <span
           key={`front-${i}`}
-          className="petal absolute top-1 z-[2] block h-2.5 w-2.5 rounded-full"
+          className="reel-petal absolute top-1 z-[2] block h-2.5 w-2.5 rounded-full"
           style={{ right: p.right, backgroundColor: p.color, animationDelay: p.delay }}
           aria-hidden="true"
         />
@@ -264,7 +264,11 @@ StoryPage.displayName = 'StoryPage';
 const CoverPage = forwardRef<HTMLDivElement, { onPrev: () => void; onNext: () => void; canPrev: boolean }>(
   ({ onPrev, onNext, canPrev }, ref) => (
     <div ref={ref} className="relative flex h-full w-full items-stretch overflow-hidden bg-navy-deep">
-      <img src={bookCoverArt} alt="Capa: Capítulos da Nossa História" className="h-full w-full object-cover" />
+      <img
+        src={bookCoverClosed}
+        alt="Capa: Capítulos da Nossa História"
+        className="book-closed-img h-full w-full object-cover"
+      />
 
       <button
         type="button"
@@ -412,20 +416,35 @@ export function OurStory({ onNavigate }: { onNavigate: (id: string) => void }) {
         alt=""
         aria-hidden="true"
         loading="lazy"
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-x-0 top-0 h-[560px] w-full object-cover object-top sm:h-[680px]"
+      />
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-[560px] bg-gradient-to-b from-navy-deep/65 via-navy-deep/15 to-navy-deep sm:h-[680px]"
+        aria-hidden="true"
+      />
+      <img
+        src={storyBg}
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        className="absolute inset-x-0 bottom-0 h-[460px] w-full object-cover object-bottom opacity-95"
+      />
+      <div
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-[460px] bg-gradient-to-t from-navy-deep/75 via-navy-deep/20 to-navy-deep"
+        aria-hidden="true"
       />
 
       <div className="relative mx-auto max-w-md text-center">
-        <p className="hero-stage hero-stage-1 font-display text-xs tracking-[0.3em] text-navy-deep/70">
+        <p className="hero-stage hero-stage-1 font-display text-xs tracking-[0.3em] text-offwhite/85">
           {siteConfig.coupleNames.groom.toUpperCase()} &amp; {siteConfig.coupleNames.bride.toUpperCase()}
         </p>
         <div className="hero-stage hero-stage-2 mx-auto mt-2 max-w-[140px]">
           <GoldDivider icon={<Heart className="h-3.5 w-3.5 fill-current" strokeWidth={1.5} />} />
         </div>
-        <h2 className="hero-stage hero-stage-3 font-script text-shimmer mt-3 text-6xl leading-none sm:text-7xl">
+        <h2 className="hero-stage hero-stage-3 font-script text-shimmer story-title mt-3 leading-none">
           Nossa História
         </h2>
-        <p className="hero-stage hero-stage-4 font-display mt-4 text-base leading-relaxed text-navy-deep/80 sm:text-lg">
+        <p className="hero-stage hero-stage-4 font-display mt-4 text-base leading-relaxed text-offwhite/85 sm:text-lg">
           Mais que um casal, somos a prova de que Deus cuida de cada detalhe no tempo certo.
         </p>
       </div>
@@ -483,9 +502,9 @@ export function OurStory({ onNavigate }: { onNavigate: (id: string) => void }) {
                 className="book-closed relative block"
               >
                 <img
-                  src={bookCoverArt}
+                  src={bookCoverClosed}
                   alt="Capa: Capítulos da Nossa História"
-                  className="h-full w-full rounded-[6px] object-cover"
+                  className="book-closed-img h-full w-full object-cover"
                 />
               </button>
             </div>
