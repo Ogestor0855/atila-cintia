@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/index.css"
+        ],
+        "createdAt": "2026-11-27T05:57:08.637Z",
+        "reason": "user-provided mockups require gold shimmer/metallic text on titles as core brand identity (acabamentos metálicos / efeitos luminosos explicitly requested)"
+      }
+    ]
+  }
+}
