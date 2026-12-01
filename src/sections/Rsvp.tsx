@@ -85,7 +85,11 @@ export function Rsvp({ onNavigate }: { onNavigate: (id: string) => void }) {
         <div className="mx-auto mt-3 max-w-[120px]">
           <RingsDivider />
         </div>
-        <h2 className="font-script text-shimmer mt-4 text-6xl leading-none sm:text-7xl">Confirme sua Presença</h2>
+        <h2 className="font-script text-shimmer mt-4 text-6xl leading-[1.15] sm:text-7xl">
+          Confirme sua
+          <br />
+          Presença
+        </h2>
         <div className="mx-auto mt-3 max-w-[90px]">
           <GoldDivider icon={<Heart className="h-3 w-3 fill-current" strokeWidth={1.5} />} />
         </div>
@@ -104,8 +108,16 @@ export function Rsvp({ onNavigate }: { onNavigate: (id: string) => void }) {
             <Check className="relative h-7 w-7 text-offwhite" strokeWidth={2.75} />
           </div>
 
-          <h2 className="font-script text-shimmer thanks-fade-enter mt-4 text-6xl leading-none sm:text-7xl">
-            {attending ? 'Obrigado!' : 'Obrigado pelo carinho!'}
+          <h2 className="font-script text-shimmer thanks-fade-enter mt-4 text-6xl leading-[1.15] sm:text-7xl">
+            {attending ? (
+              'Obrigado!'
+            ) : (
+              <>
+                Obrigado
+                <br />
+                pelo carinho!
+              </>
+            )}
           </h2>
           <p className="font-display thanks-fade-enter mt-3 text-lg text-offwhite">
             {attending ? 'Sua presença foi confirmada com sucesso!' : 'Recebemos sua resposta com muito carinho!'}

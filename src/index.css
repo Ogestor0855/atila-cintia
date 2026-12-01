@@ -605,6 +605,43 @@ body {
   }
 }
 
+/* ===== Títulos manuscritos (font-script) — largura fluida =====
+   Mesmo problema do .story-title existia em outras seções: tamanho fixo
+   (text-6xl/7xl/8xl) sem variação entre 320-639px, cortando a frase em
+   telas estreitas. Cada clamp() abaixo foi calibrado pela largura real
+   renderizada da frase (Canvas measureText, fonte Great Vibes carregada),
+   não por tentativa e erro. O tamanho original (sm:) não muda. */
+
+.hero-title {
+  white-space: nowrap;
+  font-size: clamp(3.125rem, -0.875rem + 20vw, 4.5rem);
+}
+@media (min-width: 640px) {
+  .hero-title {
+    font-size: 6rem;
+  }
+}
+
+.bigday-title {
+  white-space: nowrap;
+  font-size: clamp(2.5rem, 0.27rem + 14.29vw, 3.75rem);
+}
+@media (min-width: 640px) {
+  .bigday-title {
+    font-size: 4.5rem;
+  }
+}
+
+.giftshop-title {
+  white-space: nowrap;
+  font-size: clamp(2.5rem, -1.14rem + 18.18vw, 3.75rem);
+}
+@media (min-width: 640px) {
+  .giftshop-title {
+    font-size: 4.5rem;
+  }
+}
+
 .text-shimmer {
   background: linear-gradient(100deg, var(--color-gold-deep), var(--color-gold-light), var(--color-gold-deep));
   -webkit-background-clip: text;

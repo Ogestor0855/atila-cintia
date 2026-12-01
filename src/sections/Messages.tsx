@@ -91,7 +91,11 @@ export function Messages({ onNavigate }: { onNavigate: (id: string) => void }) {
         <div className="mx-auto mt-3 max-w-[120px]">
           <RingsDivider />
         </div>
-        <h2 className="font-script text-shimmer mt-3 text-6xl leading-none sm:text-7xl">Deixe seu Carinho</h2>
+        <h2 className="font-script text-shimmer mt-3 text-6xl leading-[1.15] sm:text-7xl">
+          Deixe seu
+          <br />
+          Carinho
+        </h2>
         <div className="mx-auto mt-3 max-w-[90px]">
           <GoldDivider icon={<Heart className="h-3 w-3 fill-current" strokeWidth={1.5} />} />
         </div>

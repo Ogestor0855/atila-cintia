@@ -54,7 +54,7 @@ export function Hero({ onNavigate }: { onNavigate: (id: string) => void }) {
         )}
 
         <div className="flex flex-1 flex-col items-center justify-center">
-          <h1 className="hero-stage hero-stage-2 font-script text-shimmer text-7xl leading-none sm:text-8xl">
+          <h1 className="hero-stage hero-stage-2 font-script text-shimmer hero-title leading-none">
             {siteConfig.coupleNames.groom} &amp; {siteConfig.coupleNames.bride}
           </h1>
           <p className="hero-stage hero-stage-3 font-display mt-4 text-xs tracking-[0.4em] text-offwhite/90 sm:text-sm">

@@ -25,7 +25,7 @@ export function BigDay({ onNavigate }: { onNavigate: (id: string) => void }) {
           <MonogramWreath>{siteConfig.monogram}</MonogramWreath>
         </p>
 
-        <h2 className="font-script text-shimmer mt-4 text-6xl leading-none sm:text-7xl">
+        <h2 className="font-script text-shimmer bigday-title mt-4 leading-none">
           {siteConfig.coupleNames.groom} &amp; {siteConfig.coupleNames.bride}
         </h2>
         <p className="font-display mt-3 text-xs tracking-[0.4em] text-offwhite/90 sm:text-sm">NOSSO CASAMENTO</p>

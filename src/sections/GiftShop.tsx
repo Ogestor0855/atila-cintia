@@ -133,7 +133,7 @@ export function GiftShop({ onNavigate }: { onNavigate: (id: string) => void }) {
       <img
         src={giftBox}
         alt="Caixa de presente decorada com laço dourado e flores"
-        className="pointer-events-none absolute left-3 top-3 h-20 w-20 rounded-2xl object-cover shadow-lg ring-2 ring-gold-light/40 sm:h-24 sm:w-24"
+        className="pointer-events-none absolute left-3 top-2 h-10 w-10 rounded-xl object-cover shadow-lg ring-2 ring-gold-light/40 sm:h-24 sm:w-24 sm:rounded-2xl"
       />
 
       <div ref={header.ref} className={`${header.className} relative mx-auto max-w-md text-center`}>
@@ -143,7 +143,7 @@ export function GiftShop({ onNavigate }: { onNavigate: (id: string) => void }) {
         <div className="mx-auto mt-2 max-w-[140px]">
           <RingsDivider />
         </div>
-        <h2 className="font-script text-shimmer mt-3 text-6xl sm:text-7xl">Lista de Presentes</h2>
+        <h2 className="font-script text-shimmer giftshop-title mt-3">Lista de Presentes</h2>
         <p className="font-display mt-2 text-offwhite/85">
           Escolha um presente especial e faça parte da realização do nosso sonho!
         </p>
