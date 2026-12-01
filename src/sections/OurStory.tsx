@@ -23,7 +23,7 @@ import thumb3 from '../assets/photos/gallery-thumb-3.jpg';
 import thumb4 from '../assets/photos/gallery-thumb-4.jpg';
 import thumb5 from '../assets/photos/gallery-thumb-5.jpg';
 import storyPolaroid from '../assets/photos/story-polaroid.jpg';
-import storyBg from '../assets/backgrounds/story-paper-floral.webp';
+import storyBg from '../assets/backgrounds/story-silk-navy.webp';
 import bookCoverArt from '../assets/book/book-cover.webp';
 import { siteConfig } from '../config/site';
 import { GoldDivider, DotIndicator, SectionNav } from '../components/Decor';
@@ -404,7 +404,7 @@ export function OurStory({ onNavigate }: { onNavigate: (id: string) => void }) {
   return (
     <section
       id="historia"
-      className="relative overflow-hidden bg-navy-gradient px-5 pb-16"
+      className="relative overflow-hidden bg-navy-deep px-5 pb-16"
       style={{ paddingTop: 'max(6.5rem, calc(env(safe-area-inset-top) + 5.5rem))' }}
     >
       <img
@@ -487,9 +487,7 @@ export function OurStory({ onNavigate }: { onNavigate: (id: string) => void }) {
                   alt="Capa: Capítulos da Nossa História"
                   className="h-full w-full rounded-[6px] object-cover"
                 />
-                <span className="book-closed-pages" aria-hidden="true" />
               </button>
-              <div className="book-ribbon" aria-hidden="true" />
             </div>
             <button
               type="button"
